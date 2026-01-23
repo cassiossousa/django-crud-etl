@@ -2,8 +2,8 @@ import json
 from django.http import JsonResponse
 from django.views.decorators.csrf import csrf_exempt
 
-from catalog.repositories import ProductRepository
-from catalog.services import ProductService
+from api.repositories import ProductRepository
+from api.services import ProductService
 from api.serializers import product_to_dict
 
 

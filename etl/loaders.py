@@ -1,4 +1,4 @@
-from catalog.models import Product
+from api.models import Product
 
 
 class ProductLoader:

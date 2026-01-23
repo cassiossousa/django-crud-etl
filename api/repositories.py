@@ -1,5 +1,5 @@
 from typing import List, Optional
-from catalog.models import Product
+from api.models import Product
 
 
 class ProductRepository:

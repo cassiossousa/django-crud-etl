@@ -1,4 +1,4 @@
-from catalog.models import Product
+from api.models import Product
 
 
 def product_to_dict(product: Product) -> dict:

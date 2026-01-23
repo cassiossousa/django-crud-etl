@@ -1,5 +1,5 @@
-from catalog.repositories import ProductRepository
-from catalog.models import Product
+from api.repositories import ProductRepository
+from api.models import Product
 
 
 class ProductService:

@@ -1,6 +1,6 @@
 from django.test import TestCase
 
-from catalog.models import Product
+from api.models import Product
 from etl.transformers import ProductTransformer
 from etl.loaders import ProductLoader
 from etl.services import ProductImportService
