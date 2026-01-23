@@ -56,6 +56,35 @@ class ProductCreateViewTest(TestCase):
         self.assertTrue(product.is_active)
 
 
+
+class ProductUpdateViewTest(TestCase):
+    def setUp(self):
+        self.product = Product.objects.create(
+            name="Laptop",
+            category="electronics",
+            price=5000,
+            sku="lpt-001",
+            is_active=True,
+        )
+
+    def test_update_product(self):
+        url = f"/api/products/{self.product.id}/"
+        payload = {
+            "price": "399.90",
+        }
+
+        response = self.client.put(
+            url,
+            payload,
+            content_type="application/json"
+        )
+
+        self.assertEqual(response.status_code, 200)
+
+        self.product.refresh_from_db()
+        self.assertEqual(str(self.product.price), "399.90")
+
+
 class ProductDeleteViewTest(TestCase):
     def setUp(self):
         self.product = Product.objects.create(
