@@ -39,6 +39,22 @@ python manage.py runserver
 
 This project uses `black` and `isort` as autoformatters for the code, in order to respect `PEP8` rules.
 
-For docstrings, it uses `pydocstyle` to check their presence on functions and classes, based on [`PEP257`](https://peps.python.org/pep-0257/).
+To format the files automatically, use:
+
+```bash
+bash scripts/format.sh
+```
+
+To only validate if the code is following the formatters (the case for CI/CD pipelines), use:
+
+```bash
+bash scripts/check.sh
+```
+
+For docstrings, it uses `pydocstyle` to check their presence on functions and classes, based on [`PEP257`](https://peps.python.org/pep-0257/). To check the code for missing docstrings, use:
+
+```bash
+bash scripts/check-docs.sh
+```
 
 Following `PEP224` was an idea for this project, but [this PEP was rejected by the Python community](https://peps.python.org/pep-0224/).
