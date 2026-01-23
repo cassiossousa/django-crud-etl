@@ -66,3 +66,13 @@ This code uses the Django testing toolbox for its tests. In order to run them, u
 ```bash
 python manage.py test
 ```
+
+## ETL Setup
+
+This project also has a simple implementation of an `etl` module that interacts with the `Product` model setup in the `api` module.
+
+To run it:
+
+```bash
+python manage.py import_products
+```

@@ -19,4 +19,4 @@ class Command(BaseCommand):
         )
 
         count = pipeline.run()
-        self.stdout.write(self.style.SUCCESS(f"Imported {count} products"))
+        self.stdout.write(self.style.SUCCESS(f"Imported {count} product(s)"))
