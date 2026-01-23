@@ -34,3 +34,11 @@ Migrate and run the Django server:
 python manage.py migrate
 python manage.py runserver
 ```
+
+## Linting and PEP
+
+This project uses `black` and `isort` as autoformatters for the code, in order to respect `PEP8` rules.
+
+For docstrings, it uses `pydocstyle` to check their presence on functions and classes, based on [`PEP257`](https://peps.python.org/pep-0257/).
+
+Following `PEP224` was an idea for this project, but [this PEP was rejected by the Python community](https://peps.python.org/pep-0224/).
