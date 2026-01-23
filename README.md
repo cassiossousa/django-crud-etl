@@ -45,7 +45,7 @@ To format the files automatically, use:
 bash scripts/format.sh
 ```
 
-To only validate if the code is following the formatters (the case for CI/CD pipelines), use:
+To only validate if the code is adequate for the formatters (the case for CI/CD pipelines), use:
 
 ```bash
 bash scripts/check.sh
@@ -58,3 +58,11 @@ bash scripts/check-docs.sh
 ```
 
 Following `PEP224` was an idea for this project, but [this PEP was rejected by the Python community](https://peps.python.org/pep-0224/).
+
+## Testing
+
+This code uses the Django testing toolbox for its tests. In order to run them, use:
+
+```bash
+python manage.py test
+```
