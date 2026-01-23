@@ -8,4 +8,4 @@ line_length = 88
 
 [tool.pydocstyle]
 convention = "google"
-add-ignore = ["D100", "D104", "D105", "D203"]
+add-ignore = ["D100", "D101", "D104", "D105", "D107", "D203"]

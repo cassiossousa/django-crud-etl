@@ -2,6 +2,7 @@ from api.models import Product
 
 
 def product_to_dict(product: Product) -> dict:
+    """Returns a dict with all properties of a product."""
     return {
         "id": product.id,
         "name": product.name,
