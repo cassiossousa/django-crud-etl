@@ -1,11 +1,9 @@
 from decimal import Decimal
 
+from etl.transform.base import Transformer
 
-class ProductTransformer:
-    """
-    Transforms raw external product data into the internal Product schema.
-    """
 
+class ProductTransformer(Transformer):
     def transform(self, raw: dict) -> dict:
         return {
             "name": raw["product_name"].strip(),

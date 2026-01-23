@@ -2,7 +2,7 @@ from decimal import Decimal
 
 from django.test import SimpleTestCase
 
-from etl.transformers import ProductTransformer
+from etl.transform.product import ProductTransformer
 
 
 class ProductTransformerTest(SimpleTestCase):
