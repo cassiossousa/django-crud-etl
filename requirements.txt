@@ -12,7 +12,9 @@ packaging==26.0
 pathspec==1.0.3
 platformdirs==4.5.1
 pycodestyle==2.14.0
+pydocstyle==6.3.0
 pyflakes==3.4.0
 pytokens==0.4.0
+snowballstemmer==3.0.1
 sqlparse==0.5.5
 tzdata==2025.3

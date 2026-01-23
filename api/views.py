@@ -12,6 +12,7 @@ service = ProductService(repository=ProductRepository())
 
 @csrf_exempt
 def products_view(request):
+    """Base view to handle endpoints without IDs (list, create)."""
     if request.method == "GET":
         products = service.list_products()
         return JsonResponse([product_to_dict(p) for p in products], safe=False)
@@ -26,6 +27,7 @@ def products_view(request):
 
 @csrf_exempt
 def product_detail_view(request, product_id: int):
+    """Gets all details of a product by its database ID."""
     try:
         if request.method == "GET":
             product = service.get_product(product_id)
