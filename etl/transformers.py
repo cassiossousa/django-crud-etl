@@ -12,5 +12,5 @@ class ProductTransformer:
             "category": raw["product_category"].lower(),
             "price": Decimal(raw["unit_price"].replace(",", ".")),
             "sku": raw["product_code"],
-            "is_active": raw["active"].strip().lower() in { "yes", "true" },
+            "is_active": raw["active"].strip().lower() in {"yes", "true"},
         }

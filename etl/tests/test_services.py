@@ -1,9 +1,9 @@
 from django.test import TestCase
 
 from api.models import Product
-from etl.transformers import ProductTransformer
 from etl.loaders import ProductLoader
 from etl.services import ProductImportService
+from etl.transformers import ProductTransformer
 
 
 class ProductETLServiceTest(TestCase):

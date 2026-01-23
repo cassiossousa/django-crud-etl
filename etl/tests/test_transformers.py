@@ -1,4 +1,5 @@
 from decimal import Decimal
+
 from django.test import SimpleTestCase
 
 from etl.transformers import ProductTransformer

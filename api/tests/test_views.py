@@ -37,14 +37,10 @@ class ProductCreateViewTest(TestCase):
             "category": "accessories",
             "price": "199.90",
             "sku": "kbd-001",
-            "is_active": True
+            "is_active": True,
         }
 
-        response = self.client.post(
-            url,
-            payload,
-            content_type="application/json"
-        )
+        response = self.client.post(url, payload, content_type="application/json")
 
         self.assertEqual(response.status_code, 201)
         self.assertEqual(Product.objects.count(), 1)
@@ -54,7 +50,6 @@ class ProductCreateViewTest(TestCase):
         self.assertEqual(product.category, "accessories")
         self.assertEqual(str(product.price), "199.90")
         self.assertTrue(product.is_active)
-
 
 
 class ProductUpdateViewTest(TestCase):
@@ -73,11 +68,7 @@ class ProductUpdateViewTest(TestCase):
             "price": "399.90",
         }
 
-        response = self.client.put(
-            url,
-            payload,
-            content_type="application/json"
-        )
+        response = self.client.put(url, payload, content_type="application/json")
 
         self.assertEqual(response.status_code, 200)
 

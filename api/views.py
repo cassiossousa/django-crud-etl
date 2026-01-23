@@ -1,11 +1,11 @@
 import json
+
 from django.http import JsonResponse
 from django.views.decorators.csrf import csrf_exempt
 
 from api.repositories import ProductRepository
-from api.services import ProductService
 from api.serializers import product_to_dict
-
+from api.services import ProductService
 
 service = ProductService(repository=ProductRepository())
 
@@ -14,10 +14,7 @@ service = ProductService(repository=ProductRepository())
 def products_view(request):
     if request.method == "GET":
         products = service.list_products()
-        return JsonResponse(
-            [product_to_dict(p) for p in products],
-            safe=False
-        )
+        return JsonResponse([product_to_dict(p) for p in products], safe=False)
 
     if request.method == "POST":
         data = json.loads(request.body)
