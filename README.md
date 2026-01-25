@@ -1,5 +1,7 @@
 # django-crud-etl
 
+![Coverage](coverage.svg)
+
 Small proof-of-concept for a CRUD+ETL system using Django, using `venv` to instantiate a virtual environment, and dependencies pinned in `requirements.txt`.
 
 ## Python & pip versions used
