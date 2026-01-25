@@ -3,7 +3,7 @@ from django.test import TestCase
 from api.models import Product
 
 
-class ProductListDetailViewTest(TestCase):
+class ProductListViewTest(TestCase):
     def setUp(self):
         self.product = Product.objects.create(
             name="Laptop",
@@ -20,6 +20,17 @@ class ProductListDetailViewTest(TestCase):
         self.assertEqual(response.status_code, 200)
         self.assertContains(response, "Laptop")
 
+
+class ProductListDetailViewTest(TestCase):
+    def setUp(self):
+        self.product = Product.objects.create(
+            name="Laptop",
+            category="electronics",
+            price=5000,
+            sku="lpt-001",
+            is_active=True,
+        )
+
     def test_product_detail_view(self):
         url = f"/api/products/{self.product.id}/"
         response = self.client.get(url)
@@ -27,6 +38,11 @@ class ProductListDetailViewTest(TestCase):
         self.assertEqual(response.status_code, 200)
         self.assertContains(response, "Laptop")
         self.assertContains(response, "electronics")
+
+    def test_product_detail_view_returns_404_if_not_found(self):
+        url = f"/api/products/{self.product.id + 1}/"
+        response = self.client.get(url)
+        self.assertEqual(response.status_code, 404)
 
 
 class ProductCreateViewTest(TestCase):
@@ -69,7 +85,6 @@ class ProductUpdateViewTest(TestCase):
         }
 
         response = self.client.put(url, payload, content_type="application/json")
-
         self.assertEqual(response.status_code, 200)
 
         self.product.refresh_from_db()
