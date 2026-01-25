@@ -107,3 +107,14 @@ class ProductDeleteViewTest(TestCase):
 
         self.assertEqual(response.status_code, 204)
         self.assertEqual(Product.objects.count(), 0)
+
+class ProductViewMethodNotAllowedTest(TestCase):
+    def test_list_view_returns_405_for_method_not_allowed(self):
+        url = f"/api/products/"
+        response = self.client.put(url)
+        self.assertEqual(response.status_code, 405)
+    
+    def test_detail_view_returns_405_for_method_not_allowed(self):
+        url = f"/api/products/1/"
+        response = self.client.post(url)
+        self.assertEqual(response.status_code, 405)
