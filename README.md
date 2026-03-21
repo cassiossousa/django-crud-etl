@@ -1,80 +1,66 @@
-# django-crud-etl
+---
+title: django-crud-etl
+repo: https://github.com/cassiossousa/django-crud-etl
+demo:
+featured: true
+category: backend
+technologies:
+  - Python
+  - Django
+summary:
+  - Django proof-of-concept implementing CRUD and ETL workflows
+  - Demonstrates backend architecture for data ingestion and processing
+  - Includes automated test coverage reporting
+highlights:
+  - CRUD API endpoints
+  - ETL pipeline structure
+  - Test coverage reporting
+---
 
-![Coverage](coverage.svg)
+# Django CRUD ETL
 
-Small proof-of-concept for a CRUD+ETL system using Django, using `venv` to instantiate a virtual environment, and dependencies pinned in `requirements.txt`.
+Proof-of-concept Django application implementing CRUD operations and ETL workflows.
 
-## Python & pip versions used
+## Project Summary
 
-* `Python`: 3.14.2
-* `pip`: 25.3
+- Built a Django backend demonstrating CRUD operations and ETL processing.
+- Implemented structured data ingestion and transformation workflows.
+- Added automated test coverage reporting.
 
-## Running locally
+## Tech Stack
 
-After cloning this repository, go to its root:
+### Core
 
-```bash
-cd django-crud-etl
-```
+- Python
+- Django
 
-It is strongly recommended to always run it from a virtual environment, in order to isolate this project's requirements from other Python projects:
+### Tooling
 
-```bash
-python -m venv venv
-source venv/Scripts/activate
-```
+- pip
+- venv
 
-Install its requirements:
+## Architecture Highlights
 
-```bash
-pip install -r requirements.txt
-```
+- Modular Django application structure separating models, views, and data processing logic.
+- ETL workflow for extracting and transforming external data before persistence.
+- Coverage reporting integrated into the project.
 
-Migrate and run the Django server:
+## Key Features
 
-```bash
-python manage.py migrate
-python manage.py runserver
-```
+- CRUD operations
+- ETL data ingestion workflow
+- Test coverage reporting
 
-## Linting and PEP
+## Quality
 
-This project uses `black` and `isort` as autoformatters for the code, in order to respect `PEP8` rules.
+- Automated coverage reporting
+- Dependency isolation using virtual environments
 
-To format the files automatically, use:
+## Repository
 
-```bash
-bash scripts/format.sh
-```
+https://github.com/cassiossousa/django-crud-etl
 
-To only validate if the code is adequate for the formatters (the case for CI/CD pipelines), use:
+## Python & pip Versions
 
-```bash
-bash scripts/check.sh
-```
-
-For docstrings, it uses `pydocstyle` to check their presence on functions and classes, based on [`PEP257`](https://peps.python.org/pep-0257/). To check the code for missing docstrings, use:
-
-```bash
-bash scripts/check-docs.sh
-```
-
-Following `PEP224` was an idea for this project, but [this PEP was rejected by the Python community](https://peps.python.org/pep-0224/).
-
-## Testing
-
-This code uses the Django testing toolbox for its tests. In order to run them, use:
-
-```bash
-python manage.py test
-```
-
-## ETL Setup
-
-This project also has a simple implementation of an `etl` module that interacts with the `Product` model setup in the `api` module.
-
-To run it:
-
-```bash
-python manage.py import_products
-```
+- Python: 3.14.2
+- pip: 25.3
