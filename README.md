@@ -2,7 +2,7 @@
 title: django-crud-etl
 repo: https://github.com/cassiossousa/django-crud-etl
 demo:
-featured: true
+featured: false
 category: backend
 technologies:
   - Python
