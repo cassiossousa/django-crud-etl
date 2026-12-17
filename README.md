@@ -17,6 +17,8 @@ highlights:
   - Test coverage reporting
 ---
 
+[English](README.md) | [Português (pt-BR)](README.pt-BR.md)
+
 # Django CRUD ETL
 
 Proof-of-concept Django application implementing CRUD operations and ETL workflows.
